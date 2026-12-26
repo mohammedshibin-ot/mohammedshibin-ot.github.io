@@ -1,2 +1,3 @@
-# muhammedshibinnt.github.io
-Personal portfolio of Muhammed Shibin
+# Mohammed Shibin
+
+Personal portfolio website: https://mohammedshibin-ot.github.io
